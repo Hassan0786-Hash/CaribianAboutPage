@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@custom-variant xs (@media (width >= 394px));
+
+@layer utilities {
+  .bg-about {
+    background:
+      linear-gradient(
+        135deg,
+        rgba(39, 64, 96, 0.85) 0%,
+        rgba(83, 144, 212, 0.85) 100%
+      ),
+      url("/images/AboutUsXS.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+}
